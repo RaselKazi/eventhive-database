@@ -12,6 +12,16 @@ This project demonstrates basic SQL concepts such as JOIN, NOT EXISTS, WHERE, GR
 
 ---
 
+## 🔗 Important Links
+
+| Resource | Link |
+|---|---|
+| **GitHub Repository** | [Event Hive API – Assignment 2](https://github.com/RaselKazi/event-hive-api-assignment-2) |
+| **Live Deployment** | [Event Hive API – Live Demo](https://eventhive-api-black.vercel.app/) |
+| **Interview Video** | Pending |
+
+
+
 ## Design Considerations
 
 - The database has three tables: `users`, `events`, and `bookings`.
