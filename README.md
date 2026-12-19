@@ -14,13 +14,11 @@ This project demonstrates basic SQL concepts such as JOIN, NOT EXISTS, WHERE, GR
 
 ## 🔗 Important Links
 
-| Resource | Link |
-|---|---|
-| **GitHub Repository** | [Event Hive API – Assignment 2](https://github.com/RaselKazi/event-hive-api-assignment-2) |
-| **Live Deployment** | [Event Hive API – Live Demo](https://eventhive-api-black.vercel.app/) |
-| **Interview Video** | Pending |
-
-
+| Resource              | Description                                                                                      |
+| --------------------- | ------------------------------------------------------------------------------------------------ |
+| **GitHub Repository** | [Event Hive Database – Assignment 3](https://github.com/RaselKazi/eventhive-database)            |
+| **ERD Diagram**       | [View Event Hive Database ERD](https://drawsql.app/teams/rasel-kazi/diagrams/eventhive-database) |
+| **Viva Video**        | [Watch Viva Presentation](https://eventhive-api-black.vercel.app/)                               |
 
 ## Design Considerations
 
@@ -110,7 +108,7 @@ The `bookings` table connects users and events.
 
 The ER diagram shows the three database tables and how they are connected.
 
-![EventHive Entity Relationship Diagram](erd/eventhive-erd.png)
+[EventHive Entity Relationship Diagram](https://drawsql.app/teams/rasel-kazi/diagrams/eventhive-database)
 
 ---
 
