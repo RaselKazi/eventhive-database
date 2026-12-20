@@ -12,11 +12,11 @@ This project demonstrates essential SQL concepts, including `INNER JOIN`, `NOT E
 
 ## Project Resources
 
-| Resource              | Description                                                                                     |
-| --------------------- | ----------------------------------------------------------------------------------------------- |
-| **GitHub Repository** | [EventHive – Database Assignment 3](https://github.com/RaselKazi/eventhive-database)            |
-| **ER Diagram**        | [Explore the Database Schema](https://drawsql.app/teams/rasel-kazi/diagrams/eventhive-database) |
-| **Viva Presentation** | [View Project Presentation](https://eventhive-api-black.vercel.app/)                            |
+| Resource              | Description                                                                                           |
+| --------------------- | ----------------------------------------------------------------------------------------------------- |
+| **GitHub Repository** | [EventHive – Database Assignment 3](https://github.com/RaselKazi/eventhive-database)                  |
+| **ER Diagram**        | [Explore the Database Schema](https://drawsql.app/teams/rasel-kazi/diagrams/eventhive-database)       |
+| **Viva Presentation** | [View Project Presentation](https://drive.google.com/drive/folders/1pUBUPFBaVFG6wUYywobMdQ2LaaE1e-o9) |
 
 ## Database Architecture
 
